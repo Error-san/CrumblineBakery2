@@ -1,0 +1,175 @@
+/* ===== GOOGLE FONTS ===== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap');
+
+/* ===== CSS VARIABLES ===== */
+:root {
+    --color-primary: #ccc2cb;
+    --color-primary-hover: #e45590;
+    --color-dark: #524f51;
+    --color-brown: #520958;
+    --color-cream: #e9e9e9;
+    --color-tan: #ce6cc1;
+    --color-mocha: #ffffff;
+    --color-white: #FFFFFF;
+    --color-gray: #cab2b2;
+    --color-gray-dark: #A39A8C;
+}
+
+/* ===== BASE RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    line-height: 1.6;
+}
+
+/* ===== ALERTS ===== */
+.alert {
+    padding: 14px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+}
+
+.alert-error {
+    background-color: #fee;
+    color: #c00;
+    border: 1px solid #fcc;
+}
+
+.alert-success {
+    background-color: #efe;
+    color: #060;
+    border: 1px solid #cfc;
+}
+
+.alert ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+/* ===== COMMON LOGO ===== */
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+    display: inline-block;
+    padding: 16px 32px;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(255, 145, 72, 0.3);
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+    background-color: var(--color-brown);
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 145, 72, 0.1);
+    margin-top: auto;
+}
+
+.site-footer p {
+    color: var(--color-gray);
+    font-size: 0.95rem;
+}
+/* ===== PRODUCT CARD LAYOUT (DASHBOARD) ===== */
+
+/* 1. The Container for the cards */
+.pastry-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 20px 0;
+}
+
+/* 2. The Individual Card */
+.pastry-card {
+    background-color: var(--color-brown); /* Using your deep purple variable */
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column; /* Stack children vertically */
+    height: 100%; /* Force all cards in a row to match height */
+    transition: transform 0.3s ease;
+}
+
+.pastry-card:hover {
+    transform: translateY(-5px);
+}
+
+/* 3. The Info Area */
+.card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Makes this section fill the rest of the card */
+}
+
+/* 4. The Description (The "Pusher") */
+.card-description {
+    font-size: 0.95rem;
+    color: var(--color-gray);
+    margin-bottom: 20px;
+    line-height: 1.5;
+    flex-grow: 1; /* This pushes the footer to the absolute bottom */
+}
+
+/* 5. The Fixed Bottom Row */
+.card-footer {
+    display: flex;
+    justify-content: space-between; /* Price on left, Button on right */
+    align-items: center;
+    margin-top: auto; /* Safety anchor */
+    padding-top: 15px;
+}
+
+.card-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-primary); /* Using your pink variable */
+}
+
+.card-button {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.card-button:hover {
+    background-color: var(--color-primary-hover);
+}
